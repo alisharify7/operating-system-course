@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+<rect width="1400" height="800" fill="#f6faf8"/>
+<text x="700" y="82" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#123b40">Two ways to organize processor roles</text>
+<rect x="60" y="130" width="620" height="540" rx="25" fill="white" stroke="#aed7ca" stroke-width="3"/>
+<rect x="720" y="130" width="620" height="540" rx="25" fill="white" stroke="#aed7ca" stroke-width="3"/>
+<text x="370" y="195" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#075f5b">SMP</text>
+<text x="1030" y="195" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#075f5b">AMP</text>
+<text x="370" y="235" text-anchor="middle" font-family="Arial" font-size="23" fill="#49696a">Peer scheduling roles</text>
+<text x="1030" y="235" text-anchor="middle" font-family="Arial" font-size="23" fill="#49696a">Assigned scheduling roles</text>
+<g font-family="Arial" font-size="25" font-weight="700" text-anchor="middle">
+<rect x="110" y="290" width="145" height="86" rx="14" fill="#d8f2e8" stroke="#6bb09c"/><text x="182" y="344" fill="#164d49">CPU 1</text>
+<rect x="288" y="290" width="145" height="86" rx="14" fill="#d8f2e8" stroke="#6bb09c"/><text x="360" y="344" fill="#164d49">CPU 2</text>
+<rect x="466" y="290" width="145" height="86" rx="14" fill="#d8f2e8" stroke="#6bb09c"/><text x="538" y="344" fill="#164d49">CPU 3</text>
+<rect x="770" y="290" width="200" height="86" rx="14" fill="#fce5c8" stroke="#d9a25b"/><text x="870" y="344" fill="#69471d">Coordinator</text>
+<rect x="1000" y="290" width="130" height="86" rx="14" fill="#d8f2e8" stroke="#6bb09c"/><text x="1065" y="344" fill="#164d49">Worker 1</text>
+<rect x="1150" y="290" width="130" height="86" rx="14" fill="#d8f2e8" stroke="#6bb09c"/><text x="1215" y="344" fill="#164d49">Worker 2</text>
+</g>
+<g stroke="#4a9d8a" stroke-width="5" fill="none">
+<path d="M182 382 V458 M360 382 V458 M538 382 V458 M182 458 H538 M360 458 V494"/>
+<path d="M870 382 V458 M1065 382 V458 M1215 382 V458 M870 458 H1215 M1030 458 V494"/>
+</g>
+<rect x="150" y="495" width="440" height="90" rx="16" fill="#e7f2ee"/><text x="370" y="550" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#164d49">Shared memory (example)</text>
+<rect x="810" y="495" width="440" height="90" rx="16" fill="#e7f2ee"/><text x="1030" y="550" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#164d49">Shared memory (also possible)</text>
+<text x="700" y="735" text-anchor="middle" font-family="Arial" font-size="26" fill="#315f60">SMP and AMP differ in processor roles, not by a universal memory rule.</text>
+</svg>

@@ -1,203 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oprating System</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="راهنمای فارسی درس سیستم‌عامل: هشت جلسه دربارهٔ مبانی، زمان‌بندی، حافظه و بن‌بست همراه با جزوه‌های اصلی.">
+<title>درس سیستم‌عامل | راهنمای جلسات</title>
+<style>
+:root{color-scheme:light;--ink:#18343b;--muted:#536b70;--line:#d9e6e2;--teal:#087d73;--deep:#064b4b;--paper:#f6faf8;--mint:#bcebd9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 Tahoma,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #eeb453;outline-offset:4px;border-radius:4px}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}.skip{position:absolute;top:-5rem;right:1rem;background:white;padding:.5rem 1rem;z-index:5}.skip:focus{top:1rem}
+header{background:#073e43;color:white;position:relative;overflow:hidden}header:before{content:"";position:absolute;width:550px;height:550px;left:-240px;top:-280px;border:1px solid #ffffff28;border-radius:50%;box-shadow:0 0 0 80px #ffffff08,0 0 0 160px #ffffff06}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;position:relative}.brand{font-weight:800;text-decoration:none}.brand b{display:inline-grid;place-items:center;width:35px;height:35px;margin-left:9px;background:var(--mint);color:var(--deep);border-radius:9px;font:800 13px Arial}.nav{display:flex;gap:22px;font-size:.83rem}.nav a{text-decoration:none;color:#c6e3dd}.nav a:hover{text-decoration:underline;color:white}
+.hero{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:7%;align-items:center;padding:65px 0 85px}.eyebrow{color:var(--mint);font-size:.78rem;font-weight:800}h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.35;letter-spacing:-.05em;margin:12px 0 20px}h1 span{color:var(--mint)}.hero p{max-width:610px;color:#d2e8e3;margin:0 0 26px}.actions{display:flex;flex-wrap:wrap;gap:10px}.button{display:inline-block;text-decoration:none;font-weight:800;font-size:.86rem;border-radius:9px;padding:9px 19px}.primary{background:var(--mint);color:var(--deep)}.secondary{border:1px solid #80aaa6;color:white}.button:hover{filter:brightness(1.08)}.stats{display:flex;flex-wrap:wrap;gap:25px;color:#c7e2dc;font-size:.78rem;margin-top:26px}.stats strong{display:block;color:white;font-size:1.15rem;line-height:1.3}
+.diagram{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:23px;box-shadow:0 25px 60px #001c2038}.diagram small{display:block;color:var(--mint);font:12px Arial;letter-spacing:.12em;direction:ltr;text-align:left;margin-bottom:15px}.step{background:#f0faf5;color:#164448;border-radius:10px;padding:9px 13px;margin:8px 0;font-size:.82rem;font-weight:700}.step:nth-of-type(2){margin-right:18px}.step:nth-of-type(3){margin-right:36px}.step:nth-of-type(4){margin-right:54px}.step b{font:800 .8rem Arial;background:#d4eae2;color:var(--deep);padding:4px 7px;border-radius:5px;margin-left:9px}
+main{padding:60px 0 80px}.intro .overline{color:var(--teal);font-size:.78rem;font-weight:800}.intro h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:2px 0 4px;letter-spacing:-.04em}.intro p{color:var(--muted);margin:0}.phase{margin-top:39px}.phase-title{display:flex;align-items:center;gap:12px;margin:0 0 15px;font-size:1.07rem}.phase-title:after{content:"";flex:1;height:1px;background:var(--line)}.phase-title span{background:#e2f2ec;color:#186b5f;font-size:.7rem;padding:4px 11px;border-radius:40px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.chapter{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:0 14px 38px #1b5d5010;display:flex;flex-direction:column;scroll-margin-top:20px}.chapter-head{display:flex;justify-content:space-between;gap:15px}.chapter small{display:block;color:var(--teal);font-size:.73rem;font-weight:800}.chapter h3{font-size:1.23rem;line-height:1.5;margin:3px 0 9px;letter-spacing:-.03em}.number{font:800 2.4rem Arial;color:#afd9cd;line-height:1}.chapter p{font-size:.86rem;color:var(--muted);margin:0 0 13px}.topics{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 17px;padding:0}.topics li{font-size:.73rem;font-weight:700;color:#285e56;background:#edf6f2;border:1px solid #dfeee9;border-radius:7px;padding:2px 8px}.takeaway{margin-top:auto;background:#fff8eb;border-right:3px solid #e8aa4f;border-radius:6px;padding:9px 12px;color:#695438;font-size:.78rem}.takeaway strong{color:#795015}.links{border-top:1px solid var(--line);margin-top:16px;padding-top:13px;display:flex;flex-wrap:wrap;gap:6px 17px}.links a{color:var(--deep);font-size:.78rem;font-weight:800;text-decoration:none}.links a:hover{text-decoration:underline}.links a:after{content:" ↗";font-family:Arial}.links .pdf{color:#6c6065}.notice{margin-top:45px;background:#e9f4ee;border:1px solid #d2e8dc;border-radius:15px;padding:22px 25px}.notice h2{font-size:1rem;margin:0 0 3px}.notice p{font-size:.83rem;color:#46665b;margin:0}.notice a{font-weight:800;color:var(--deep)}footer{background:#eaf1ed;border-top:1px solid var(--line);padding:23px 0;color:#506963;font-size:.78rem}.footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:750px){.hero{grid-template-columns:1fr;padding:48px 0 62px}.diagram{max-width:480px}.grid{grid-template-columns:1fr}}@media(max-width:450px){.nav{gap:10px}.nav a:last-child{display:none}.chapter{padding:19px}.stats{gap:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body dir="rtl">
-    <h1 class="text-center my-5">جدول محتوا</h1>
-    <table class="table my-5 table-dark table-bordered table-hover">
-        <thead>
-            <tr>
-                <th>عنوان</th>
-                <th>لینک</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>جلسه اول</td>
-                <td><a href="./Lecture-1/lecture-1.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td> جلسه دوم (بخش اول)</td>
-                <td><a href="./Lecture-2/Lecture-2-1.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه دوم (بخش دوم)</td>
-                <td><a href="./Lecture-2/Lecture-2-2.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه سوم</td>
-                <td><a href="./Lecture-3/Lecture-3.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه چهارم</td>
-                <td><a href="./Lecture-4/Lecture-4.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه پنجم</td>
-                <td><a href="./Lecture-5/Lecture-5.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه ششم</td>
-                <td><a href="./Lecture-6/Lecture-6.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه هفتم</td>
-                <td><a href="./Lecture-7/Lecture-7.htm">مشاهده</a></td>
-            </tr>
-            <tr>
-                <td>جلسه هشتم</td>
-                <td><a href="./Lecture-8/Lecture-8.htm">مشاهده</a></td>
-            </tr>
-        </tbody>
-    </table>
-
-
-<pre style="direction:ltr">
-    
-    Lecture 1 topics:
-        
-        
-        Definition of OS
-        use of os
-        services that os provide
-            File management
-            Program development
-            Program execution
-            I/O Management 
-            Debugging
-            Accounting
-            Access Control
-        Multi Programming
-        Time Sharing and multi Tasking
-        Job Pool and Job scheduler
-        Virtual Memory
-        Swap
-        Job Scheduling
-        Process and program
-
-
-    Lecture 2 topics:
-
-        Interactive and batch os
-        buffering and spooling
-        Multi Process (summetric and asymmetric) 
-        Distributed and RealTime(Soft-Hard)
-        Process Management
-        File Management 
-        I/O management 
-        Storage Management
-        Memory Management
-        Operating System Architecture
-            Monolithic os
-            Layered Os
-            Micro kernel
-            Modules
-            Virtual Machine
-            Client-Server
-            Hybrid Os
-            
-            
-
-Lecture 3 topics:
-        
-        Process Status
-            New
-            Ready
-            Wait - Suspend
-            Terminate
-            Running
-        I/O and CPU Burst
-        Scheduling
-        Schedulers in OS
-            Long Term Scheduler
-            Middle Term Scheduler
-            Short Term Scheduler
-            I/O Scheduler
-        CPU scheduling
-        Preemptive and Non Preemptive Scheduling
-        Interrupt
-            Internal interrupts (Trap)
-            External interrupts (Hw)
-            software interrupts svc
-        Dispatcher
-        Dispatch Latency
-        The criteria for scheduling.      
-        
-
-
-
-    Lecture 4 topics:
-
-        Scheduling algorithms
-        First come First Serve 
-        Shortest Job First - Shortest-remaining-time-first 
-        FIFO
-        PCB
-        Convoy Effect 
-
-        Lecture 5 topics:
-
-        Priority scheduling
-        indefinite Blocking
-        Starvation
-        (Round Robin) RR
-        Context Switch
-        Multilevel queue
-        Multilevel feedback queue
-        Aging
-
-
-    lecture 6 topics:
-            
-        Storage hierarchy 
-            register
-            cache 
-            memory
-            disk cache
-            optical disk
-            usb etc
-        Paging
-        Base Hardware
-        Address binding
-        Physical and logical Address
-            logical and physical address space
-            mmu
-        swapping
-        Contiguous Memory allocation
-        Memory Allocation
-        Memory Allocation Algorithm
-            First-Fit
-            Best-Fit
-            Wors-Fit
-            Next-Fit
-        External Fragmentation
-        Internal Fragmentation
-        compaction
-            
-            
-
-
-</pre>
-    
-
-    <div class="info mt-5 d-flex flex-column justify-content-center align-items-center">
-        <p>Follow my Social Networks</p>
-        <div class="d-flex justify-content-center align-items-center">
-            <a href="https://github.com/alisharify7" class="mx-2 fs-2">
-                <i class="bi bi-github"></i>
-            </a>
-            <a href="https://twitter.com/alisharify7" class="mx-2 fs-2">
-                <i class="bi bi-twitter"></i>
-            </a>
-        </div>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+<body>
+<a class="skip" href="#chapters">رفتن به فهرست جلسات</a>
+<header><div class="wrap"><nav class="top" aria-label="ناوبری اصلی"><a class="brand" href="./"><b aria-hidden="true">OS</b>درس سیستم‌عامل</a><div class="nav"><a href="#chapters">جلسات درس</a><a href="https://github.com/alisharify7/operating-system-course">مخزن گیت‌هاب</a></div></nav><div class="hero"><div><span class="eyebrow">جزوهٔ آزاد • دانشگاه شهید بهشتی</span><h1>سیستم‌عامل را<br><span>قدم‌به‌قدم یاد بگیرید.</span></h1><p>از نقش سیستم‌عامل و فرایندها تا زمان‌بندی پردازنده، مدیریت حافظه و بن‌بست. برای هر جلسه، مسیر مطالعه و جزوهٔ اصلی در دسترس است.</p><div class="actions"><a class="button primary" href="#chapters">شروع مطالعه ←</a><a class="button secondary" href="#about">دربارهٔ مجموعه</a></div><div class="stats"><span><strong>۸ جلسه</strong>مسیر آموزشی</span><span><strong>۹ جزوه</strong>HTML و PDF</span><span><strong>۴ بخش</strong>موضوعی</span></div></div><div class="diagram" aria-label="مسیر مباحث دوره"><small>LEARNING PATH / OS</small><div class="step"><b>01</b>مبانی و معماری</div><div class="step"><b>02</b>فرایند و زمان‌بندی</div><div class="step"><b>03</b>مدیریت حافظه</div><div class="step"><b>04</b>بن‌بست و منابع</div></div></div></div></header>
+<main id="chapters" class="wrap"><div class="intro"><span class="overline">نقشهٔ راه درس</span><h2>فصل‌ها و جزوه‌ها</h2><p>جلسات به ترتیب پیش‌نیاز چیده شده‌اند. توضیح کوتاه هر فصل کمک می‌کند موضوع را پیش از باز کردن جزوه بشناسید.</p></div>
+<section class="phase" aria-labelledby="phase-1"><h2 class="phase-title" id="phase-1"><span>بخش ۱</span>مبانی سیستم‌عامل</h2><div class="grid">
+<article class="chapter" id="lecture-1"><div class="chapter-head"><div><small>جلسهٔ اول</small><h3>سیستم‌عامل چیست؟</h3></div><span class="number" aria-hidden="true">01</span></div><p>سیستم‌عامل منابع سخت‌افزاری را مدیریت می‌کند و خدمات مشترکی مثل اجرای برنامه، ورودی و خروجی و مدیریت فایل در اختیار برنامه‌ها می‌گذارد.</p><ul class="topics"><li>خدمات سیستم‌عامل</li><li>چندبرنامگی</li><li>اشتراک زمانی</li><li>برنامه و فرایند</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> برنامه یک فایل ایستا است؛ فرایند، نمونهٔ در حال اجرای آن است.</div><div class="links"><a href="course.html#lecture-1">درسنامهٔ فصل</a><a href="Lecture-1/lecture-1.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-1/lecture-1.pdf">دریافت PDF</a></div></article>
+<article class="chapter" id="lecture-2"><div class="chapter-head"><div><small>جلسهٔ دوم • دو بخش</small><h3>گونه‌ها و معماری سیستم‌عامل</h3></div><span class="number" aria-hidden="true">02</span></div><p>شیوه‌های اجرای کارها، مسئولیت‌های سیستم‌عامل و ساختارهای رایج آن را مقایسه کنید؛ از سیستم دسته‌ای و تعاملی تا هستهٔ یکپارچه و ریزهسته.</p><ul class="topics"><li>پردازش دسته‌ای و تعاملی</li><li>بلادرنگ</li><li>مدیریت منابع</li><li>معماری هسته</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> «نوع سیستم» به رفتار آن اشاره دارد؛ «معماری» به سازمان‌دهی اجزای آن.</div><div class="links"><a href="course.html#lecture-2">درسنامهٔ فصل</a><a href="Lecture-2/Lecture-2-1.htm">بخش اول</a><a href="Lecture-2/Lecture-2-2.htm">بخش دوم</a><a class="pdf" href="Lecture-2/Lecture-2-1.pdf">PDF اول</a><a class="pdf" href="Lecture-2/Lecture-2-2.pdf">PDF دوم</a></div></article>
+</div></section>
+<section class="phase" aria-labelledby="phase-2"><h2 class="phase-title" id="phase-2"><span>بخش ۲</span>فرایند و زمان‌بندی</h2><div class="grid">
+<article class="chapter" id="lecture-3"><div class="chapter-head"><div><small>جلسهٔ سوم</small><h3>چرخهٔ حیات فرایند</h3></div><span class="number" aria-hidden="true">03</span></div><p>حالت‌های فرایند، نوبت‌های پردازنده و ورودی و خروجی، نقش زمان‌بندها و معیارهای ارزیابی زمان‌بندی را دنبال کنید.</p><ul class="topics"><li>آماده، اجرا و انتظار</li><li>انواع زمان‌بند</li><li>وقفه</li><li>تخصیص‌گر پردازنده</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> فرایندی که منتظر ورودی و خروجی است، هنوز آمادهٔ گرفتن CPU نیست.</div><div class="links"><a href="course.html#lecture-3">درسنامهٔ فصل</a><a href="Lecture-3/Lecture-3.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-3/Lecture-3.pdf">دریافت PDF</a></div></article>
+<article class="chapter" id="lecture-4"><div class="chapter-head"><div><small>جلسهٔ چهارم</small><h3>الگوریتم‌های پایهٔ زمان‌بندی</h3></div><span class="number" aria-hidden="true">04</span></div><p>الگوریتم‌های «اولین ورودی، اولین خدمت» و «کوتاه‌ترین کار» را با توجه به ترتیب اجرا، زمان انتظار و اثر کاروانی بررسی کنید.</p><ul class="topics"><li>FCFS / FIFO</li><li>SJF</li><li>SRTF</li><li>اثر کاروانی</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> SRTF نسخهٔ وقفه‌پذیر SJF است؛ ورود کار کوتاه‌تر می‌تواند کار فعلی را قطع کند.</div><div class="links"><a href="course.html#lecture-4">درسنامهٔ فصل</a><a href="Lecture-4/Lecture-4.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-4/Lecture-4.pdf">دریافت PDF</a></div></article>
+<article class="chapter" id="lecture-5"><div class="chapter-head"><div><small>جلسهٔ پنجم</small><h3>اولویت، نوبت‌گردشی و صف‌ها</h3></div><span class="number" aria-hidden="true">05</span></div><p>زمان‌بندی اولویتی و نوبت‌گردشی را بشناسید و ببینید صف‌های چندسطحی چگونه میان پاسخ‌گویی و عدالت تعادل برقرار می‌کنند.</p><ul class="topics"><li>Priority</li><li>Round Robin</li><li>صف چندسطحی</li><li>پیری و گرسنگی</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> پیری با افزایش تدریجی اولویت کارهای منتظر، احتمال گرسنگی را کم می‌کند.</div><div class="links"><a href="course.html#lecture-5">درسنامهٔ فصل</a><a href="Lecture-5/Lecture-5.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-5/Lecture-5.pdf">دریافت PDF</a></div></article>
+</div></section>
+<section class="phase" aria-labelledby="phase-3"><h2 class="phase-title" id="phase-3"><span>بخش ۳</span>مدیریت حافظه</h2><div class="grid">
+<article class="chapter" id="lecture-6"><div class="chapter-head"><div><small>جلسهٔ ششم</small><h3>آدرس‌دهی و تخصیص حافظه</h3></div><span class="number" aria-hidden="true">06</span></div><p>از سلسله‌مراتب حافظه و آدرس منطقی و فیزیکی شروع کنید و به جابه‌جایی، تخصیص پیوسته و روش‌های انتخاب فضای آزاد برسید.</p><ul class="topics"><li>MMU</li><li>Swapping</li><li>First / Best / Worst Fit</li><li>قطعه‌قطعه‌شدن</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> قطعه‌قطعه‌شدن خارجی میان ناحیه‌ها رخ می‌دهد؛ داخلی داخل ناحیهٔ تخصیص‌یافته است.</div><div class="links"><a href="course.html#lecture-6">درسنامهٔ فصل</a><a href="Lecture-6/Lecture-6.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-6/Lecture-6.pdf">دریافت PDF</a></div></article>
+<article class="chapter" id="lecture-7"><div class="chapter-head"><div><small>جلسهٔ هفتم</small><h3>صفحه‌بندی و قطعه‌بندی</h3></div><span class="number" aria-hidden="true">07</span></div><p>دو روش سازمان‌دهی فضای آدرس را مرور کنید: صفحه‌های هم‌اندازه برای نگاشت حافظه و قطعه‌های منطقی با اندازه‌های متفاوت.</p><ul class="topics"><li>Paging</li><li>Segmentation</li><li>سخت‌افزار قطعه‌بندی</li><li>نگاشت آدرس</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> صفحه‌بندی اندازهٔ ثابت دارد؛ قطعه‌بندی مرزهای منطقی برنامه را دنبال می‌کند.</div><div class="links"><a href="course.html#lecture-7">درسنامهٔ فصل</a><a href="Lecture-7/Lecture-7.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-7/Lecture-7.pdf">دریافت PDF</a></div></article>
+</div></section>
+<section class="phase" aria-labelledby="phase-4"><h2 class="phase-title" id="phase-4"><span>بخش ۴</span>مدیریت منابع</h2><div class="grid">
+<article class="chapter" id="lecture-8"><div class="chapter-head"><div><small>جلسهٔ هشتم</small><h3>بن‌بست</h3></div><span class="number" aria-hidden="true">08</span></div><p>شرایط لازم برای بن‌بست و راه‌های برخورد با آن را بررسی کنید و وابستگی فرایندها و منابع را با گراف تخصیص منابع ببینید.</p><ul class="topics"><li>چهار شرط بن‌بست</li><li>پیشگیری</li><li>گراف تخصیص منابع</li><li>انتظار دوری</li></ul><div class="takeaway"><strong>نکتهٔ کلیدی:</strong> اگر یکی از چهار شرط لازم برقرار نباشد، بن‌بست رخ نمی‌دهد.</div><div class="links"><a href="course.html#lecture-8">درسنامهٔ فصل</a><a href="Lecture-8/Lecture-8.htm">مطالعهٔ جزوه</a><a class="pdf" href="Lecture-8/Lecture-8.pdf">دریافت PDF</a></div></article>
+</div></section>
+<aside class="notice" id="about"><h2>دربارهٔ این مجموعه</h2><p>این راهنما دسترسی به جزوه‌های درس سیستم‌عامل را آسان می‌کند. متن کامل، شکل‌ها و مثال‌های هر جلسه در فایل اصلی همان جلسه قرار دارند. <a href="course.html#corrections">فهرست اصلاحات جزوه‌ها</a> را هم بخوانید. برای مشارکت به <a href="https://github.com/alisharify7/operating-system-course">مخزن پروژه</a> سر بزنید.</p></aside>
+</main><footer><div class="wrap footer"><span>جزوه‌های آزاد درس سیستم‌عامل • دانشگاه شهید بهشتی</span><span>منابع: Tanenbaum &amp; Bos · Stallings · Silberschatz, Gagne &amp; Galvin</span></div></footer>
 </body>
 </html>

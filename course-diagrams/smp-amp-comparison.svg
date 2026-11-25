@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1300" viewBox="0 0 900 1300">
+<rect width="900" height="1300" fill="#f6faf8"/>
+<text x="450" y="82" text-anchor="middle" font-family="Arial" font-size="39" font-weight="700" fill="#123b40">SMP and AMP</text>
+<text x="450" y="126" text-anchor="middle" font-family="Arial" font-size="24" fill="#45696a">Compare processor roles</text>
+<rect x="50" y="175" width="800" height="440" rx="26" fill="white" stroke="#a7d5c7" stroke-width="3"/>
+<rect x="50" y="665" width="800" height="440" rx="26" fill="white" stroke="#a7d5c7" stroke-width="3"/>
+<text x="95" y="252" font-family="Arial" font-size="42" font-weight="700" fill="#075f5b">SMP</text>
+<text x="95" y="330" font-family="Arial" font-size="29" fill="#183c40">Processors have peer roles.</text>
+<text x="95" y="392" font-family="Arial" font-size="29" fill="#183c40">Each may run ready work.</text>
+<text x="95" y="454" font-family="Arial" font-size="29" fill="#183c40">Coordination is distributed.</text>
+<rect x="95" y="510" width="710" height="65" rx="12" fill="#e6f4ee"/><text x="120" y="553" font-family="Arial" font-size="24" fill="#215d53">Memory may be shared.</text>
+<text x="95" y="742" font-family="Arial" font-size="42" font-weight="700" fill="#075f5b">AMP</text>
+<text x="95" y="820" font-family="Arial" font-size="29" fill="#183c40">Processors have assigned roles.</text>
+<text x="95" y="882" font-family="Arial" font-size="29" fill="#183c40">A coordinator may assign work.</text>
+<text x="95" y="944" font-family="Arial" font-size="29" fill="#183c40">Workers handle designated tasks.</text>
+<rect x="95" y="1000" width="710" height="65" rx="12" fill="#e6f4ee"/><text x="120" y="1043" font-family="Arial" font-size="24" fill="#215d53">Memory may also be shared.</text>
+<text x="450" y="1190" text-anchor="middle" font-family="Arial" font-size="25" fill="#315f60">Memory topology is a separate design choice.</text>
+</svg>
